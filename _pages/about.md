@@ -26,6 +26,7 @@ As an active member of the Python open-source community and a passionate writer 
 - [10/2026] Presented my research, "Persistent Initialization Susceptibility in a Hamiltonian Variational Eigensolver: Consequences for Reliable Benchmarking", at the [Science Atlantic MSCS 2026 conference](https://www.linkedin.com/posts/m-umair01_quantumcomputing-quantumalgorithms-vqe-activity-7521601705705406464-Q4__) in Saint John, and as a [poster](https://media.unb.ca/2026/October/2026-Poster-Symposium/i-sMsk5Zr/A) at the University of New Brunswick's Graduate Research Poster Symposium in Fredericton.
 - [10/2026] Won **1st place** in Atlantic Canada at the [Qollab x IonQ Hackathon 2026](https://qollab.xyz/explore/hackathon-2026/acenet) with [Q-Avoid](https://github.com/MUmairAB/q-avoid), a quantum computing project on satellite collision risk. Covered by [NB Tech News](https://nbtechnews.ca/articles/unb-qollab-ionq-acenet-q-avoid-2026).
 - [9/2026] Presented my project, "Evaluation failure modes in variational quantum methods", at [Calcul Québec's summer program event](https://www.linkedin.com/posts/m-umair01_activity-7505442991533154304-5U7J). During the program I worked with MonarQ, their 24-qubit quantum computer. My supervisor [wrote about it here](https://www.linkedin.com/posts/m-umair01_activity-7505460808882212878-8J2N).
+- [9/2026] Transferred from Blekinge Institute of Technology, Sweden, to the [University of New Brunswick](https://www.unb.ca/), Canada, to continue my Master's in Computer Science (with a focus on AI).
 - [6/2026] Selected for **Calcul Québec's 2026 Summer Program in Quantum Computing**, as [one of four students from Atlantic Canada](https://www.ace-net.ca/four-atlantic-students-participate-in-calcul-quebec-summer-quantum-program/). 19 projects were selected from 55 applications.
 - [8/2025] Started my [Master's program in AI and Machine Learning](https://www.bth.se/english/education/programmes/masters-programme-in-ai-and-machine-learning-120-hp) at [Blekinge Institute of Technology](https://www.bth.se/english), Sweden.
 - [2/2025] Published an article [DeepSeek — AI’s Linus Torvalds Moment](https://theumairakram.medium.com/deepseek-ais-linus-torvalds-moment-96653b9273f9).
@@ -82,8 +83,10 @@ October, 2024
   *Date:* January 12, 2023
 
 # Education
-- Master of Science in AI and Machine Learning, [Blekinge Institute of Technology (BTH)](https://www.bth.se/english), Sweden <br>
-*2025-onwards* <br>
+- Master's in Computer Science (with a focus on AI), [University of New Brunswick](https://www.unb.ca/), Canada <br>
+*2026-onwards* <br>
+  * Transferred from the Master of Science in AI and Machine Learning at [Blekinge Institute of Technology (BTH)](https://www.bth.se/english), Sweden, where I studied from 2025 to 2026
+
 - Bachelor of Science in Electrical Engineering, [National University of Computer and Emerging Sciences](https://www.nu.edu.pk/), NUCES-FAST, Pakistan <br>
 *2018* <br>
   * Received **Silver Medal** on securing [2nd position](https://www.nu.edu.pk/Campus/Chiniot-Faisalabad/MedalHolders) in my department
