@@ -30,7 +30,7 @@ As an active member of the Python open-source community and a passionate writer 
 - [8/2025] Started my [Master's program in AI and Machine Learning](https://www.bth.se/english/education/programmes/masters-programme-in-ai-and-machine-learning-120-hp) at [Blekinge Institute of Technology](https://www.bth.se/english), Sweden.
 - [2/2025] Published an article [DeepSeek — AI’s Linus Torvalds Moment](https://theumairakram.medium.com/deepseek-ais-linus-torvalds-moment-96653b9273f9).
 - [10/2024] Our paper [UAV-based detection of landmines using infrared thermography](https://arxiv.org/pdf/2410.23998) is accepted to IJCVR.
-- [05/2024] Joined [Depo IQ, USA](https://depoiq.com/) as a **Senior Machine Learning Engineer**.
+- [05/2024] Joined [InFactIQ, USA](https://infactiq.com/) as a **Senior Machine Learning Engineer**.
 - [10/2016] Organized and hosted a two-day seminar [Machine Learning for Signal Processing & Big Data Analytics](https://fb.me/e/7mdHNpOJB).
 
 <figure style="display:block; margin:1em 0; max-width:260px;">
@@ -107,7 +107,7 @@ October, 2024
 # Work Experience
 
 - **Senior Machine Learning Engineer** <br>
-[Depo IQ](https://depoiq.com/), USA (Remote) <br> 
+[InFactIQ](https://infactiq.com/), USA (Remote) <br>
 *May/2024 - To Date*
 
   * Develop RESTful APIs for experimental pipelines for efficient analysis of legal text using both the proprietary and open-source LLMs. Do research and development (R&D) to find new methodologies to address complex problems in the legal domain, and thus contribute to the advancements in NLP research.
