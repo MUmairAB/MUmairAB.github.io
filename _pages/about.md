@@ -23,6 +23,7 @@ As an active member of the Python open-source community and a passionate writer 
 
 
 # News
+- [10/2026] Won **1st place** in Atlantic Canada at the [Qollab x IonQ Hackathon 2026](https://qollab.xyz/explore/hackathon-2026/acenet) with [Q-Avoid](https://github.com/MUmairAB/q-avoid), a quantum computing project on satellite collision risk. Covered by [NB Tech News](https://nbtechnews.ca/articles/unb-qollab-ionq-acenet-q-avoid-2026).
 - [8/2025] Started my [Master's program in AI and Machine Learning](https://www.bth.se/english/education/programmes/masters-programme-in-ai-and-machine-learning-120-hp) at [Blekinge Institute of Technology](https://www.bth.se/english), Sweden.
 - [2/2025] Published an article [DeepSeek — AI’s Linus Torvalds Moment](https://theumairakram.medium.com/deepseek-ais-linus-torvalds-moment-96653b9273f9).
 - [10/2024] Our paper [UAV-based detection of landmines using infrared thermography](https://arxiv.org/pdf/2410.23998) is accepted to IJCVR.
@@ -236,6 +237,7 @@ Linear Circuit Analysis, [Prof. Dr. Syed Ali Mohsin](https://theorg.com/org/fast
 
 
 # Honors and Awards
+- Won **1st place** out of 26 projects at the ACENET (Atlantic Canada) node of the Qollab x IonQ Hackathon 2026, along with the Most Impact and Best of Quantum Impact awards.
 - Recognized with **2 Gold Medals** (Spring 2017, Fall 2014), **1 Silver Medal** (Spring 2015), and **2 Bronze Medals** (Fall 2016, Fall 2017), for consistently ranking at the top of my class and demonstrating academic excellence in semester results at NUCES-FAST University.
 - Honored with the prestigious [Dean's List of Honors](https://www.nu.edu.pk/Campus/Chiniot-Faisalabad/DeanLists) award five times (Spring 2018, Fall 2017, Spring 2017, Fall 2016, Fall 2014) in the recognition of my exceptional academic performance at NUCES-FAST University.
 - Served as Host and Chair of the Editorial Board for the esteemed [IEEE Student Branch](https://cfd.nu.edu.pk/societies/ieee-student-branch/) at NUCES-FAST University, where I led the editorial direction of key publications, and hosted a range of tehnical and social events.
