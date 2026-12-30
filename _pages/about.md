@@ -169,7 +169,7 @@ Linear Circuit Analysis, [Prof. Dr. Syed Ali Mohsin](https://theorg.com/org/fast
 
 **Classification of Disaster Tweets With Transformer-Based NLP Model for Effective Disaster Relief Efforts** [[GitHub](https://github.com/MUmairAB/Disaster-Tweets-Classification-using-Transformers)]<br>
   * Developed a transformer-based NLP model from scratch for binary classification of disaster-related tweets. <br>
-  * The model can distinguish actual emergency tweets requiring immediate support from the non-emergency content with an accuracy of 98.99%.
+  * The model can distinguish tweets about real disasters from the other content with a validation accuracy of 76% to 79%.
 
 </div>
 </div>
