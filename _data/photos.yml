@@ -1,0 +1,24 @@
+# Photos of events. "alt" describes the photo for visitors who cannot see it.
+talk-title:
+  src: /images/events/talk-title.webp
+  width: 648
+  height: 720
+  alt: "Umair Akram in front of the title slide of the talk"
+  caption: "Presenting my research at the Science Atlantic MSCS 2026 conference."
+talk-slide:
+  src: /images/events/talk-slide.webp
+  width: 600
+  height: 592
+  alt: "Umair Akram explaining a slide about quantum and classical computers"
+poster:
+  src: /images/events/poster.webp
+  width: 740
+  height: 683
+  alt: "Umair Akram beside the research poster"
+  caption: "With my poster at UNB's Graduate Research Poster Symposium. Photo: UNB."
+monarq:
+  src: /images/events/monarq.webp
+  width: 520
+  height: 693
+  alt: "Umair Akram beside MonarQ, the quantum computer at Calcul Québec"
+  caption: "With the quantum computer MonarQ at Calcul Québec. Photo: Calcul Québec."

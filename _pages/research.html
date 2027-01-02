@@ -1,0 +1,18 @@
+---
+permalink: /research/
+title: Research
+---
+<h1>Research</h1>
+<h2 id="publications">Publication</h2>
+<article class="row"><a class="thumb" href="{{ '/projects/landmine-detection/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/images/projects/landmine.webp' | relative_url }}" width="826" height="417" alt="" loading="lazy"></a><div><h3><a href="https://arxiv.org/abs/2410.23998">UAV-based detection of landmines using infrared thermography</a></h3>
+<p>M. U. A. Butt, Z. Naveed, U. Javed</p>
+<p>International Journal of Computational Vision and Robotics. Accepted, forthcoming.</p>
+<p class="links"><a href="https://arxiv.org/abs/2410.23998">arXiv</a><a href="https://doi.org/10.1504/IJCVR.2024.10066473">Journal record</a><a href="{{ '/projects/landmine-detection/' | relative_url }}">Project page</a></p></div></article>
+
+<h2>Talks and posters</h2>
+<dl class="dated">
+{% for talk in site.data.talks %}<div class="with-photo"><dt>{{ talk.when }}</dt><dd><strong>{{ talk.title }}</strong><p>{{ talk.where | smartify }}</p>{% include links.html links=talk.links %}</dd><dd>{% include photo.html name=talk.photo short=true caption=talk.caption %}</dd></div>
+{% endfor %}</dl>
+
+<h2 id="articles">Articles</h2>
+{% include entry-list.html items=site.data.articles %}

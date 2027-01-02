@@ -1,0 +1,32 @@
+awards:
+  - when: "2026"
+    title: "1st place in Atlantic Canada, Qollab x IonQ Hackathon 2026"
+    text: "1st out of 26 projects at the ACENET node, with the Most Impact and Best of Quantum Impact awards."
+    links:
+      Results: https://qollab.xyz/explore/hackathon-2026/acenet
+      NB Tech News: https://nbtechnews.ca/articles/unb-qollab-ionq-acenet-q-avoid-2026
+  - when: "2018"
+    title: "Silver Medal for 2nd position in my department"
+    text: "Bachelor of Science in Electrical Engineering, NUCES-FAST."
+    links:
+      Medal holders: https://www.nu.edu.pk/Campus/Chiniot-Faisalabad/MedalHolders
+  - when: "2014 – 2018"
+    title: "Dean's List of Honors, five times"
+    text: "Fall 2014, Fall 2016, Spring 2017, Fall 2017 and Spring 2018, NUCES-FAST."
+    links:
+      "Dean's lists": https://www.nu.edu.pk/Campus/Chiniot-Faisalabad/DeanLists
+  - when: "2014 – 2017"
+    title: "Medals for semester results"
+    text: "2 Gold (Fall 2014, Spring 2017), 1 Silver (Spring 2015) and 2 Bronze (Fall 2016, Fall 2017), NUCES-FAST."
+
+activities:
+  - role: "Host and Chair"
+    title: "IEEE Student Branch, NUCES-FAST"
+    text: "Hosted technical and social events, and chaired the Editorial Board."
+    links:
+      Student branch: https://cfd.nu.edu.pk/societies/ieee-student-branch/
+  - role: "Volunteer instructor"
+    title: "SOS Children's Village, Pakistan"
+    text: "Taught C++ programming to underprivileged students."
+    links:
+      SOS Faisalabad: https://www.sos.org.pk/Faisalabad

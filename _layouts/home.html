@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{% assign projects = site.projects | where: 'home', true | sort: 'order' %}
+<div class="top">
+<div id="about-me">
+<h1>{{ page.heading }}</h1>
+{{ content }}
+</div>
+<section>
+<h2 id="technical-skills">Skills</h2>
+<dl class="dated skills">
+{% for item in site.data.skills %}{% if item.home %}<div><dt>{{ item.group }}</dt><dd>{{ item.skills }}</dd></div>
+{% endif %}{% endfor %}</dl>
+<p class="more"><a href="{{ '/skills/' | relative_url }}">All skills</a></p>
+</section>
+{% include photo.html name='talk-title' first=true %}
+</div>
+
+<h2 id="work-experience">Work experience</h2>
+<dl class="dated skills">
+{% for job in site.data.experience %}<div><dt>{{ job.when }}</dt><dd><strong>{{ job.title }}</strong>, {% include inline.html text=job.employer %}</dd></div>
+{% endfor %}</dl>
+<p class="more"><a href="{{ '/work-experience/' | relative_url }}">Details of each job</a></p>
+
+<h2 id="projects">Recent projects</h2>
+{% include project-table.html projects=projects %}
+<p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>
+
+<h2 id="news">News</h2>
+<dl class="dated">
+{% for item in site.data.news %}<div><dt>{{ item.when }}</dt><dd>{% include inline.html text=item.text %}</dd></div>
+{% endfor %}</dl>
+<div class="photos">{% include photo.html name='poster' %}{% include photo.html name='monarq' %}</div>
+
+<script>
+// Links to sections of the former one-page site that now have a page of their own.
+(function () {
+  var moved = {
+    '#publications': '/research/#publications',
+    '#articles': '/research/#articles',
+    '#education': '/education/',
+    '#teaching': '/work-experience/',
+    '#honors-and-awards': '/awards/'
+  };
+  if (moved[location.hash]) location.replace(moved[location.hash]);
+})();
+</script>

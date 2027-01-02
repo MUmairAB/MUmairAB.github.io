@@ -1,0 +1,32 @@
+# "home: true" shows the group on the homepage. "projects" are file names from _projects.
+- group: "AI agents and LLMs"
+  skills: "Agentic AI, MCP, RAG, LangChain, LangGraph, Smolagents, Hugging Face, Ollama"
+  home: true
+  projects: [injection-defenses, ckan-reader-mcp, job-hunt-copilot]
+- group: "Machine learning"
+  skills: "PyTorch, TensorFlow, Keras, Scikit-Learn, XGBoost, CatBoost"
+  home: true
+  projects: [scania-maintenance, deepfake-detection]
+- group: "NLP and computer vision"
+  skills: "Transformers, CNN, LSTM, OpenCV, NLTK"
+  home: true
+  projects: [deepfake-detection, landmine-detection]
+- group: "Cloud and deployment"
+  skills: "AWS, GCP, FastAPI, Docker, CI/CD, Linux, Git"
+  home: true
+  projects: [job-hunt-copilot, ckan-reader-mcp]
+- group: "Programming"
+  skills: "Python, SQL, C/C++, MATLAB"
+  home: true
+- group: "Databases"
+  skills: "PostgreSQL, MongoDB, Pinecone, Neo4j"
+  home: true
+- group: "Data and apps"
+  skills: "Pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit, Gradio"
+  projects: [vardsignal]
+- group: "Quantum computing"
+  skills: "Qiskit"
+  projects: [q-avoid]
+- group: "Embedded systems"
+  skills: "Arduino, Raspberry Pi, ESP32, PCB design"
+  projects: [landmine-detection]

@@ -1,0 +1,7 @@
+---
+permalink: /work-experience/
+title: Work experience
+---
+<h1>Work experience</h1>
+{% for job in site.data.experience %}<article class="job"><div class="when">{{ job.when }}</div><div><h2>{{ job.title }}</h2><p class="org">{% include inline.html text=job.employer %}</p><ul>{% for line in job.work %}<li>{{ line | smartify }}</li>{% endfor %}</ul></div></article>
+{% endfor %}

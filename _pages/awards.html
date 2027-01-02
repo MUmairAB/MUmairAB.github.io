@@ -1,0 +1,11 @@
+---
+permalink: /awards/
+title: Awards
+---
+<h1>Honors and awards</h1>
+<h2>Awards</h2>
+{% for item in site.data.awards.awards %}<article class="job"><div class="when">{{ item.when }}</div><div><h3>{{ item.title | smartify }}</h3><p>{{ item.text | smartify }}</p>{% include links.html links=item.links %}</div></article>
+{% endfor %}
+<h2>Volunteering and activities</h2>
+{% for item in site.data.awards.activities %}<article class="job"><div class="when">{{ item.role }}</div><div><h3>{{ item.title | smartify }}</h3><p>{{ item.text | smartify }}</p>{% include links.html links=item.links %}</div></article>
+{% endfor %}

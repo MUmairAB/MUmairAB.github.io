@@ -1,0 +1,22 @@
+# Talks and posters, newest first. "photo" is a name from photos.yml.
+- when: Oct 2026
+  title: "Persistent Initialization Susceptibility in a Hamiltonian Variational Eigensolver: Consequences for Reliable Benchmarking"
+  where: "Talk at the Science Atlantic MSCS 2026 conference, Saint John."
+  links:
+    LinkedIn post: https://www.linkedin.com/posts/m-umair01_quantumcomputing-quantumalgorithms-vqe-activity-7521601705705406464-Q4__
+  photo: talk-slide
+- when: Oct 2026
+  title: "Persistent Initialization Susceptibility in a Hamiltonian Variational Eigensolver: Consequences for Reliable Benchmarking"
+  where: "Poster at the University of New Brunswick's Graduate Research Poster Symposium, Fredericton."
+  links:
+    "Photo on UNB's site": https://media.unb.ca/2026/October/2026-Poster-Symposium/i-sMsk5Zr/A
+  photo: poster
+  caption: "Photo: UNB."
+- when: Sep 2026
+  title: "Evaluation failure modes in variational quantum methods"
+  where: "Talk at Calcul Québec's summer program event."
+  links:
+    LinkedIn post: https://www.linkedin.com/posts/m-umair01_activity-7505442991533154304-5U7J
+    LinkedIn post by my supervisor: https://www.linkedin.com/posts/m-umair01_activity-7505460808882212878-8J2N
+  photo: monarq
+  caption: "With MonarQ. Photo: Calcul Québec."

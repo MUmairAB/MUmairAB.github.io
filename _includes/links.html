@@ -1,0 +1,1 @@
+{% if include.links %}<p class="links">{% for link in include.links %}<a href="{{ link[1] }}">{{ link[0] | smartify }}</a>{% endfor %}</p>{% endif %}

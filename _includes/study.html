@@ -1,0 +1,2 @@
+{% for item in include.items %}<article class="job"><div class="when">{{ item.when }}</div><div><h3>{{ item.title | smartify }}</h3><p class="org">{% include inline.html text=item.school %}</p>{% if item.note %}<p>{% include inline.html text=item.note %}</p>{% endif %}</div></article>
+{% endfor %}

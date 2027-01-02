@@ -1,0 +1,11 @@
+---
+permalink: /projects/
+title: Projects
+---
+{% assign projects = site.projects | sort: 'order' %}
+<h1>Projects</h1>
+{% include project-table.html projects=projects %}
+<h2>More projects</h2>
+{% for group in site.data.more_projects %}<h3 class="group">{{ group.area }}</h3>
+{% include entry-list.html items=group.projects %}
+{% endfor %}

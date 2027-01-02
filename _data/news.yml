@@ -1,0 +1,11 @@
+# News on the homepage, newest first. Links use Markdown.
+- when: Oct 2026
+  text: "Presented my research on initialization in a variational quantum eigensolver at the [Science Atlantic MSCS 2026 conference](https://www.linkedin.com/posts/m-umair01_quantumcomputing-quantumalgorithms-vqe-activity-7521601705705406464-Q4__) in Saint John."
+- when: Oct 2026
+  text: "Won 1st place in Atlantic Canada at the [Qollab x IonQ Hackathon 2026](https://qollab.xyz/explore/hackathon-2026/acenet) with [Q-Avoid](/projects/q-avoid/)."
+- when: Sep 2026
+  text: "Presented my project on variational quantum methods at [Calcul Québec's summer program event](https://www.linkedin.com/posts/m-umair01_activity-7505442991533154304-5U7J)."
+- when: Sep 2026
+  text: "Transferred from Blekinge Institute of Technology, Sweden, to the University of New Brunswick, Canada, to continue my Master's in Computer Science (with a focus on AI)."
+- when: Jun 2026
+  text: "Selected for [Calcul Québec's 2026 Summer Program in Quantum Computing](https://www.ace-net.ca/four-atlantic-students-participate-in-calcul-quebec-summer-quantum-program/)."

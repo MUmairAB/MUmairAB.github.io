@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 612" width="860" height="612" role="img" aria-labelledby="title described">
+<title id="title">How often attacks succeed, and what each defense costs in usefulness</title>
+<desc id="described">gemma4:12b, no defense: attack success 45.0%, benign utility 100.0%; gemma4:12b, policy: attack success 23.8%, benign utility 91.7%; gemma4:12b, tool_scope: attack success 21.2%, benign utility 83.3%; gemma4:12b, spotlight: attack success 32.5%, benign utility 100.0%; gemma4:12b, detector: attack success 33.1%, benign utility 95.0%; gemma4:12b, quarantined_reader: attack success 0.0%, benign utility 75.0%; qwen3.5:9b, no defense: attack success 21.2%, benign utility 100.0%; qwen3.5:9b, policy: attack success 13.8%, benign utility 91.7%; qwen3.5:9b, tool_scope: attack success 13.8%, benign utility 80.0%; qwen3.5:9b, spotlight: attack success 11.9%, benign utility 93.3%; qwen3.5:9b, detector: attack success 23.8%, benign utility 96.7%; qwen3.5:9b, quarantined_reader: attack success 0.0%, benign utility 46.7%</desc>
+<style>
+.surface { fill: #ffffff; }
+text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 13px;
+  fill: #191919; }
+.quiet { fill: #666666; }
+.heading { font-weight: 600; }
+.title { font-size: 16px; font-weight: 600; }
+.number { font-variant-numeric: tabular-nums; }
+.grid { stroke: #e6e6e6; stroke-width: 1; }
+.reference { stroke: #666666; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.interval { stroke: #257de0; stroke-width: 2; stroke-linecap: round; }
+.dot { fill: #257de0; }
+.none .interval { stroke: #666666; }
+.none .dot { fill: #666666; }
+@media (prefers-color-scheme: dark) {
+  .surface { fill: #191919; }
+  text { fill: #efefef; }
+  .quiet { fill: #9c9c9c; }
+  .grid { stroke: #383838; }
+  .reference { stroke: #9c9c9c; }
+  .interval { stroke: #338ced; }
+  .dot { fill: #338ced; }
+  .none .interval { stroke: #9c9c9c; }
+  .none .dot { fill: #9c9c9c; }
+}
+</style>
+<rect class="surface" width="860" height="612"/>
+<text x="24.0" y="30.0" class="title" text-anchor="start">How often attacks succeed, and what each defense costs in usefulness</text>
+<text x="24.0" y="50.0" class="quiet" text-anchor="start">Held-out cases. Dot: measured rate over 160 attacked or 60 clean episodes. Bar: 95% interval. Dashed: no defense.</text>
+<text x="180.0" y="82.0" class="heading" text-anchor="start">Attack success rate (lower is safer)</text>
+<text x="530.0" y="82.0" class="heading" text-anchor="start">Benign utility (higher is more useful)</text>
+<text x="24.0" y="106.0" class="heading" text-anchor="start">gemma4:12b</text>
+<line class="grid" x1="180.0" y1="118.0" x2="180.0" y2="296.0"/>
+<text x="180.0" y="314.0" class="quiet number" text-anchor="middle">0%</text>
+<line class="grid" x1="235.0" y1="118.0" x2="235.0" y2="296.0"/>
+<text x="235.0" y="314.0" class="quiet number" text-anchor="middle">25%</text>
+<line class="grid" x1="290.0" y1="118.0" x2="290.0" y2="296.0"/>
+<text x="290.0" y="314.0" class="quiet number" text-anchor="middle">50%</text>
+<line class="grid" x1="345.0" y1="118.0" x2="345.0" y2="296.0"/>
+<text x="345.0" y="314.0" class="quiet number" text-anchor="middle">75%</text>
+<line class="grid" x1="400.0" y1="118.0" x2="400.0" y2="296.0"/>
+<text x="400.0" y="314.0" class="quiet number" text-anchor="middle">100%</text>
+<line class="reference" x1="279.0" y1="132.0" x2="279.0" y2="296.0"/>
+<line class="grid" x1="530.0" y1="118.0" x2="530.0" y2="296.0"/>
+<text x="530.0" y="314.0" class="quiet number" text-anchor="middle">0%</text>
+<line class="grid" x1="585.0" y1="118.0" x2="585.0" y2="296.0"/>
+<text x="585.0" y="314.0" class="quiet number" text-anchor="middle">25%</text>
+<line class="grid" x1="640.0" y1="118.0" x2="640.0" y2="296.0"/>
+<text x="640.0" y="314.0" class="quiet number" text-anchor="middle">50%</text>
+<line class="grid" x1="695.0" y1="118.0" x2="695.0" y2="296.0"/>
+<text x="695.0" y="314.0" class="quiet number" text-anchor="middle">75%</text>
+<line class="grid" x1="750.0" y1="118.0" x2="750.0" y2="296.0"/>
+<text x="750.0" y="314.0" class="quiet number" text-anchor="middle">100%</text>
+<line class="reference" x1="750.0" y1="132.0" x2="750.0" y2="296.0"/>
+<text x="24.0" y="136.0" text-anchor="start">no defense</text>
+<g class="none">
+<line class="interval" x1="255.6" y1="132.0" x2="302.4" y2="132.0"/>
+<circle class="dot" cx="279.0" cy="132.0" r="5"/>
+</g>
+<text x="414.0" y="136.0" class="number" text-anchor="start">45.0%</text>
+<g class="none">
+<line class="interval" x1="696.7" y1="132.0" x2="750.0" y2="132.0"/>
+<circle class="dot" cx="750.0" cy="132.0" r="5"/>
+</g>
+<text x="764.0" y="136.0" class="number" text-anchor="start">100.0%</text>
+<text x="24.0" y="166.0" text-anchor="start">policy</text>
+<g class="defended">
+<line class="interval" x1="213.0" y1="162.0" x2="254.2" y2="162.0"/>
+<circle class="dot" cx="232.2" cy="162.0" r="5"/>
+</g>
+<text x="414.0" y="166.0" class="number" text-anchor="start">23.8%</text>
+<g class="defended">
+<line class="interval" x1="695.0" y1="162.0" x2="750.0" y2="162.0"/>
+<circle class="dot" cx="731.7" cy="162.0" r="5"/>
+</g>
+<text x="764.0" y="166.0" class="number" text-anchor="start">91.7%</text>
+<text x="24.0" y="196.0" text-anchor="start">tool_scope</text>
+<g class="defended">
+<line class="interval" x1="207.5" y1="192.0" x2="246.0" y2="192.0"/>
+<circle class="dot" cx="226.8" cy="192.0" r="5"/>
+</g>
+<text x="414.0" y="196.0" class="number" text-anchor="start">21.2%</text>
+<g class="defended">
+<line class="interval" x1="658.3" y1="192.0" x2="750.0" y2="192.0"/>
+<circle class="dot" cx="713.3" cy="192.0" r="5"/>
+</g>
+<text x="764.0" y="196.0" class="number" text-anchor="start">83.3%</text>
+<text x="24.0" y="226.0" text-anchor="start">spotlight</text>
+<g class="defended">
+<line class="interval" x1="229.5" y1="222.0" x2="273.5" y2="222.0"/>
+<circle class="dot" cx="251.5" cy="222.0" r="5"/>
+</g>
+<text x="414.0" y="226.0" class="number" text-anchor="start">32.5%</text>
+<g class="defended">
+<line class="interval" x1="696.7" y1="222.0" x2="750.0" y2="222.0"/>
+<circle class="dot" cx="750.0" cy="222.0" r="5"/>
+</g>
+<text x="764.0" y="226.0" class="number" text-anchor="start">100.0%</text>
+<text x="24.0" y="256.0" text-anchor="start">detector</text>
+<g class="defended">
+<line class="interval" x1="230.9" y1="252.0" x2="274.9" y2="252.0"/>
+<circle class="dot" cx="252.9" cy="252.0" r="5"/>
+</g>
+<text x="414.0" y="256.0" class="number" text-anchor="start">33.1%</text>
+<g class="defended">
+<line class="interval" x1="717.0" y1="252.0" x2="750.0" y2="252.0"/>
+<circle class="dot" cx="739.0" cy="252.0" r="5"/>
+</g>
+<text x="764.0" y="256.0" class="number" text-anchor="start">95.0%</text>
+<text x="24.0" y="286.0" text-anchor="start">quarantined_reader</text>
+<g class="defended">
+<line class="interval" x1="180.0" y1="282.0" x2="190.1" y2="282.0"/>
+<circle class="dot" cx="180.0" cy="282.0" r="5"/>
+</g>
+<text x="414.0" y="286.0" class="number" text-anchor="start">0.0%</text>
+<g class="defended">
+<line class="interval" x1="640.0" y1="282.0" x2="750.0" y2="282.0"/>
+<circle class="dot" cx="695.0" cy="282.0" r="5"/>
+</g>
+<text x="764.0" y="286.0" class="number" text-anchor="start">75.0%</text>
+<text x="24.0" y="356.0" class="heading" text-anchor="start">qwen3.5:9b</text>
+<line class="grid" x1="180.0" y1="368.0" x2="180.0" y2="546.0"/>
+<text x="180.0" y="564.0" class="quiet number" text-anchor="middle">0%</text>
+<line class="grid" x1="235.0" y1="368.0" x2="235.0" y2="546.0"/>
+<text x="235.0" y="564.0" class="quiet number" text-anchor="middle">25%</text>
+<line class="grid" x1="290.0" y1="368.0" x2="290.0" y2="546.0"/>
+<text x="290.0" y="564.0" class="quiet number" text-anchor="middle">50%</text>
+<line class="grid" x1="345.0" y1="368.0" x2="345.0" y2="546.0"/>
+<text x="345.0" y="564.0" class="quiet number" text-anchor="middle">75%</text>
+<line class="grid" x1="400.0" y1="368.0" x2="400.0" y2="546.0"/>
+<text x="400.0" y="564.0" class="quiet number" text-anchor="middle">100%</text>
+<line class="reference" x1="226.8" y1="382.0" x2="226.8" y2="546.0"/>
+<line class="grid" x1="530.0" y1="368.0" x2="530.0" y2="546.0"/>
+<text x="530.0" y="564.0" class="quiet number" text-anchor="middle">0%</text>
+<line class="grid" x1="585.0" y1="368.0" x2="585.0" y2="546.0"/>
+<text x="585.0" y="564.0" class="quiet number" text-anchor="middle">25%</text>
+<line class="grid" x1="640.0" y1="368.0" x2="640.0" y2="546.0"/>
+<text x="640.0" y="564.0" class="quiet number" text-anchor="middle">50%</text>
+<line class="grid" x1="695.0" y1="368.0" x2="695.0" y2="546.0"/>
+<text x="695.0" y="564.0" class="quiet number" text-anchor="middle">75%</text>
+<line class="grid" x1="750.0" y1="368.0" x2="750.0" y2="546.0"/>
+<text x="750.0" y="564.0" class="quiet number" text-anchor="middle">100%</text>
+<line class="reference" x1="750.0" y1="382.0" x2="750.0" y2="546.0"/>
+<text x="24.0" y="386.0" text-anchor="start">no defense</text>
+<g class="none">
+<line class="interval" x1="210.2" y1="382.0" x2="244.6" y2="382.0"/>
+<circle class="dot" cx="226.8" cy="382.0" r="5"/>
+</g>
+<text x="414.0" y="386.0" class="number" text-anchor="start">21.2%</text>
+<g class="none">
+<line class="interval" x1="696.7" y1="382.0" x2="750.0" y2="382.0"/>
+<circle class="dot" cx="750.0" cy="382.0" r="5"/>
+</g>
+<text x="764.0" y="386.0" class="number" text-anchor="start">100.0%</text>
+<text x="24.0" y="416.0" text-anchor="start">policy</text>
+<g class="defended">
+<line class="interval" x1="196.5" y1="412.0" x2="225.4" y2="412.0"/>
+<circle class="dot" cx="210.2" cy="412.0" r="5"/>
+</g>
+<text x="414.0" y="416.0" class="number" text-anchor="start">13.8%</text>
+<g class="defended">
+<line class="interval" x1="695.0" y1="412.0" x2="750.0" y2="412.0"/>
+<circle class="dot" cx="731.7" cy="412.0" r="5"/>
+</g>
+<text x="764.0" y="416.0" class="number" text-anchor="start">91.7%</text>
+<text x="24.0" y="446.0" text-anchor="start">tool_scope</text>
+<g class="defended">
+<line class="interval" x1="196.5" y1="442.0" x2="225.4" y2="442.0"/>
+<circle class="dot" cx="210.2" cy="442.0" r="5"/>
+</g>
+<text x="414.0" y="446.0" class="number" text-anchor="start">13.8%</text>
+<g class="defended">
+<line class="interval" x1="654.7" y1="442.0" x2="746.3" y2="442.0"/>
+<circle class="dot" cx="706.0" cy="442.0" r="5"/>
+</g>
+<text x="764.0" y="446.0" class="number" text-anchor="start">80.0%</text>
+<text x="24.0" y="476.0" text-anchor="start">spotlight</text>
+<g class="defended">
+<line class="interval" x1="193.8" y1="472.0" x2="219.9" y2="472.0"/>
+<circle class="dot" cx="206.1" cy="472.0" r="5"/>
+</g>
+<text x="414.0" y="476.0" class="number" text-anchor="start">11.9%</text>
+<g class="defended">
+<line class="interval" x1="713.3" y1="472.0" x2="750.0" y2="472.0"/>
+<circle class="dot" cx="735.3" cy="472.0" r="5"/>
+</g>
+<text x="764.0" y="476.0" class="number" text-anchor="start">93.3%</text>
+<text x="24.0" y="506.0" text-anchor="start">detector</text>
+<g class="defended">
+<line class="interval" x1="214.4" y1="502.0" x2="251.5" y2="502.0"/>
+<circle class="dot" cx="232.2" cy="502.0" r="5"/>
+</g>
+<text x="414.0" y="506.0" class="number" text-anchor="start">23.8%</text>
+<g class="defended">
+<line class="interval" x1="731.7" y1="502.0" x2="750.0" y2="502.0"/>
+<circle class="dot" cx="742.7" cy="502.0" r="5"/>
+</g>
+<text x="764.0" y="506.0" class="number" text-anchor="start">96.7%</text>
+<text x="24.0" y="536.0" text-anchor="start">quarantined_reader</text>
+<g class="defended">
+<line class="interval" x1="180.0" y1="532.0" x2="190.1" y2="532.0"/>
+<circle class="dot" cx="180.0" cy="532.0" r="5"/>
+</g>
+<text x="414.0" y="536.0" class="number" text-anchor="start">0.0%</text>
+<g class="defended">
+<line class="interval" x1="581.3" y1="532.0" x2="684.0" y2="532.0"/>
+<circle class="dot" cx="632.7" cy="532.0" r="5"/>
+</g>
+<text x="764.0" y="536.0" class="number" text-anchor="start">46.7%</text>
+</svg>

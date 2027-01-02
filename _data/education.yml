@@ -1,0 +1,18 @@
+degrees:
+  - title: "Master's in Computer Science (with a focus on AI)"
+    school: "[University of New Brunswick](https://www.unb.ca/), Canada"
+    when: "2026 – Present"
+    note: "Graduate Research Assistant in the Responsible AI Lab, Faculty of Computer Science."
+  - title: "Master of Science in AI and Machine Learning"
+    school: "[Blekinge Institute of Technology (BTH)](https://www.bth.se/english), Sweden"
+    when: "2025 – 2026"
+    note: "Transferred to the University of New Brunswick, Canada, in September 2026 to continue my Master's."
+  - title: "Bachelor of Science in Electrical Engineering"
+    school: "[NUCES-FAST](https://www.nu.edu.pk/), Pakistan"
+    when: "2018"
+    note: "Silver Medal for [2nd position](https://www.nu.edu.pk/Campus/Chiniot-Faisalabad/MedalHolders) in my department."
+
+courses:
+  - title: "CISSP preparation course"
+    school: "[Al-Nafi](https://alnafi.com/)"
+    when: "2022"

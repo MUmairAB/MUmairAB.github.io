@@ -7,7 +7,8 @@
 
 # Site Settings
 title                    : "Umair Akram"
-description              : "Senior Machine Learning Engineer, InFactIQ, USA"
+description              : "Senior Machine Learning Engineer with over 5 years of experience in building and deploying AI systems. Projects, work experience, skills and research."
+url                      : "https://mumairab.github.io"
 repository               : "MUmairAB/MUmairAB.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -119,6 +120,13 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+
 # Defaults
 defaults:
   # _pages
@@ -128,6 +136,12 @@ defaults:
     values:
       layout: default
       author_profile: true
+  # _projects
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
 
 
 # Sass/SCSS

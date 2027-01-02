@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<p class="crumb"><a href="{{ '/projects/' | relative_url }}">Projects</a></p>
+<h1>{{ page.title | smartify }}</h1>
+<p class="lead">{% include inline.html text=page.lead %}</p>
+<dl class="facts">
+{% for fact in page.facts %}<div><dt>{{ fact[0] }}</dt><dd>{{ fact[1] | smartify }}</dd></div>
+{% endfor %}</dl>
+{% include links.html links=page.links %}
+{% include figure.html main=true src=page.figure.src width=page.figure.width height=page.figure.height alt=page.figure.alt caption=page.figure.caption %}
+<div class="text">
+{{ content }}
+</div>

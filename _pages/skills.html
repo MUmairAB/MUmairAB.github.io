@@ -1,0 +1,8 @@
+---
+permalink: /skills/
+title: Skills
+---
+<h1>Skills</h1>
+<dl class="dated skills full">
+{% for item in site.data.skills %}<div><dt>{{ item.group }}</dt><dd>{{ item.skills }}{% if item.projects %}<p class="used">Projects: {% for slug in item.projects %}{% assign path = '/projects/' | append: slug | append: '/' %}{% assign project = site.projects | where: 'url', path | first %}<a href="{{ project.url | relative_url }}">{{ project.short_title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}</dd></div>
+{% endfor %}</dl>

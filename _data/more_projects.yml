@@ -1,0 +1,51 @@
+# Projects without their own page, grouped by area.
+- area: "Machine learning"
+  projects:
+    - title: "Network attack detection"
+      text: "LSTM autoencoders that learn from normal traffic. The same models get a ROC-AUC of 0.999 or 0.66, and only the grouping of the test data is different."
+      url: https://github.com/MUmairAB/Network-Attack-Detection-using-LSTM-Autoencoders
+    - title: "Football player selection"
+      text: "Streamlit app that finds and compares players with similar skills, with data from the game FIFA 19."
+      url: https://github.com/MUmairAB/Football-Player-Selection-using-Machine-Learning
+    - title: "Heart disease prediction for men and women"
+      text: "Compares separate models for each gender with one model for both."
+      url: https://github.com/MUmairAB/Gender-Based-Comparative-Analysis-of-Heart-Disease-Prediction-Models
+    - title: "Stroke prediction and Python package"
+      text: "XGBoost model for a dataset of 5,110 patients, published on PyPI as BrainStrokeClassifier."
+      url: https://github.com/MUmairAB/Stroke-Prediction-using-Machine-Learning
+    - title: "Breast cancer detection in tissue images"
+      text: "CNN trained from scratch on 277,524 image patches, with 87.2% accuracy on held-out patches."
+      url: https://github.com/MUmairAB/Breast-Cancer-Detection-using-CNNs-in-TensorFlow
+    - title: "Model deployment on AWS"
+      text: "A trained model served as a REST API with FastAPI on AWS EC2."
+      url: https://github.com/MUmairAB/AWS-ML-Model-Deployment-with-REST-API
+- area: "Natural language processing"
+  projects:
+    - title: "NewsGPT"
+      text: "Prototype API that summarizes a news article from its link, with LangChain, FastAPI and BART."
+      url: https://github.com/MUmairAB/NewsGPT-Using-LangChain-and-FastAPI
+    - title: "Classification of disaster tweets"
+      text: "Transformer encoder written from scratch in Keras, with a validation accuracy of 76% to 79%."
+      url: https://github.com/MUmairAB/Disaster-Tweets-Classification-using-Transformers
+    - title: "Climate change tweets"
+      text: "Collected 1.02 million tweets and measured the sentiment of 968,090 of them."
+      url: https://github.com/MUmairAB/Twitter-Climate-Change-Sentiment-Analysis
+- area: "Quantum computing"
+  projects:
+    - title: "Quantum benchmark on MonarQ"
+      text: "Four ways to estimate the lowest energy of a small quantum system, including measurements on a real quantum computer."
+      url: https://github.com/MUmairAB/quantum-tfim-monarq-benchmark
+    - title: "PhaseCheck"
+      text: "Web app that shows which quantum circuit errors your measurements can and cannot see."
+      url: https://github.com/MUmairAB/PhaseCheck-Finding-Hidden-Errors-in-Quantum-Circuits
+    - title: "ChemScope"
+      text: "Comparison of quantum samples with classical methods for a molecular energy calculation."
+      url: https://github.com/MUmairAB/ChemScope-Quantum-vs-Classical-Molecular-Energy
+    - title: "Roost"
+      text: "Browser puzzle game about measuring an object without touching it, with a Qiskit experiment."
+      url: https://github.com/MUmairAB/Roost-A-Quantum-Puzzle-Game-in-the-Dark
+- area: "Robotics"
+  projects:
+    - title: "Combat robot"
+      text: "17 kg robot with two weapons, controlled over Bluetooth from an Android app."
+      url: https://github.com/MUmairAB/Combat-Robot

@@ -1,0 +1,6 @@
+<div class="scroll"><table class="index">
+<thead><tr><th>Project</th><th>Area</th><th>What it does and the main result</th><th>Date</th></tr></thead>
+<tbody>
+{% for project in include.projects %}<tr><th scope="row"><a href="{{ project.url | relative_url }}">{{ project.short_title }}</a></th><td>{{ project.area }}</td><td>{{ project.summary | smartify }}</td><td class="year">{{ project.when }}</td></tr>
+{% endfor %}</tbody>
+</table></div>

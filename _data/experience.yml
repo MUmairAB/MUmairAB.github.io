@@ -1,0 +1,28 @@
+# Jobs, newest first.
+- title: "Senior Machine Learning Engineer"
+  employer: "[InFactIQ](https://infactiq.com/), USA (Remote)"
+  when: "May 2024 – Present"
+  work:
+    - "Grew the product from summaries of transcripts to several AI features that handle legal and medical documents."
+    - "Designed, built and shipped Legal Admissions detection, Contradiction analysis, Document Summarization, a RAG-based chatbot and Medical document analysis as FastAPI services."
+    - "Owned the services in production, including monitoring, fixing errors and the CI/CD pipelines."
+- title: "Data Scientist"
+  employer: "aiGoT, Italy (Remote)"
+  when: "Sep 2023 – Apr 2024"
+  work:
+    - "Developed end-to-end ML workflows for NLP and computer vision applications for the hospitality industry."
+- title: "AI / ML Engineer"
+  employer: "Freelance"
+  when: "Nov 2022 – Aug 2023"
+  work:
+    - "Provided AI solutions for disease diagnostics, recommendation systems, image classification and generative AI."
+- title: "Machine Learning Engineer"
+  employer: "Future Analytica"
+  when: "Aug 2021 – Oct 2022"
+  work:
+    - "Developed end-to-end Machine Learning and Deep Learning pipelines for NLP applications."
+- title: "Lab Engineer"
+  employer: "NUCES-FAST, Pakistan"
+  when: "Aug 2018 – Jul 2021"
+  work:
+    - "Designed and delivered lab courses to undergraduate engineering and computer science students, and co-supervised their final year theses."

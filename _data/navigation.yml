@@ -1,31 +1,15 @@
-# main links links
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
-  - title: "News"
-    url: "/#news"
-
-  - title: "Publications"
-    url: "/#publications"
-
-  - title: "Articles"
-    url: "/#articles"
-
-  - title: "Education"
-    url: "/#education"
-
-  - title: "Technical Skills"
-    url: "/#technical-skills"
-
-  - title: "Work Experience"
-    url: "/#work-experience"
-
-  - title: "Projects"
-    url: "/#projects"
-
-  - title: "Teaching"
-    url: "/#teaching"
-
-  - title: "Honors and Awards"
-    url: "/#honors-and-awards"
+  - title: Home
+    url: /
+  - title: Projects
+    url: /projects/
+  - title: Work experience
+    url: /work-experience/
+  - title: Education
+    url: /education/
+  - title: Skills
+    url: /skills/
+  - title: Research
+    url: /research/
+  - title: Awards
+    url: /awards/

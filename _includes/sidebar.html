@@ -1,14 +1,19 @@
-{% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="sidebar sticky">
-  {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
-  {% if page.sidebar %}
-    {% for s in page.sidebar %}
-      {% if s.image %}
-        <img src= "{{ s.image }}" alt="{% if s.image_alt %}{{ s.image_alt }}{% endif %}">
-      {% endif %}
-      {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
-      {% if s.text %}{{ s.text | markdownify }}{% endif %}
-    {% endfor %}
-  {% endif %}
-  </div>
-{% endif %}
+<header>
+<img class="photo" src="{{ '/images/umair-akram.webp' | relative_url }}" width="132" height="132" alt="{{ site.author.name }}">
+<div class="who">
+<p class="name"><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></p>
+<p>{{ site.author.location }}</p>
+</div>
+<nav aria-label="Main"><ul>
+{% for item in site.data.navigation.main %}{% assign current = '' %}{% if page.url == item.url %}{% assign current = 'page' %}{% elsif page.collection == 'projects' and item.url == '/projects/' %}{% assign current = 'true' %}{% endif %}
+<li><a href="{{ item.url | relative_url }}"{% if current != '' %} aria-current="{{ current }}"{% endif %}>{{ item.title }}</a></li>{% endfor %}
+</ul></nav>
+<ul class="contact">
+<li><a href="mailto:{{ site.author.email }}">Email</a></li>
+<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a></li>
+<li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
+<li><a href="{{ site.author.medium }}">Medium</a></li>
+<li><a href="https://www.kaggle.com/{{ site.author.kaggle }}">Kaggle</a></li>
+</ul>
+</header>
